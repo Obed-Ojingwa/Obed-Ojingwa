@@ -16,6 +16,12 @@ I build production-grade mobile apps and backend-heavy web products for fintech,
 </div>
 
 ---
+<div align="center">
+  
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Obed-Ojingwa&theme=0)](https://git-wrapped.com/profiles/Obed-Ojingwa)
+
+<div/>
+
 
 ## What I do
 
